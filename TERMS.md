@@ -54,4 +54,5 @@ We may change these terms. The newest version is always on this page, with its d
 
 ## Contact
 
-moderntacticalwarfare@gmail.com
+- Email: moderntacticalwarfare@gmail.com
+- GitHub: [write an issue](https://github.com/Azvazgaming/ModernTacticalWarfare-Playtest/issues). Everybody can read what you write there, so use email for anything personal.
