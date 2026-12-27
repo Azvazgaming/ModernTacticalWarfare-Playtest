@@ -40,7 +40,7 @@ The game is made with Unity. Unity's analytics, crash reports and ads are turned
 
 ## Your choices
 
-You can ask what we have about you, and ask us to correct or delete it, at the contact address below. This can only be what you sent us yourself, such as a note.
+You can ask what we have about you, and ask us to correct or delete it, with the contacts below. This can only be what you sent us yourself, such as a note.
 
 To delete what is on your computer, remove the folder of the game, its shortcuts, and the folders and registry entry named above.
 
@@ -54,4 +54,5 @@ If the game starts to handle information in another way, for example with online
 
 ## Contact
 
-moderntacticalwarfare@gmail.com
+- Email: moderntacticalwarfare@gmail.com
+- GitHub: [write an issue](https://github.com/Azvazgaming/ModernTacticalWarfare-Playtest/issues). Everybody can read what you write there, so use email for anything personal.
