@@ -17,6 +17,7 @@ The game shows war, gunfire and blood. If you are under 18, ask a parent or guar
 - Take models, sounds, code or other parts out of the game to use them in something else, unless their own license allows it.
 - Pretend that you made the game or speak for us.
 - Use the game to break the law or to harm others.
+- Cheat in online battles, or attack, overload or disturb the invite service or another player's connection.
 
 Where the law gives you rights that these terms can't take away, you keep them.
 
@@ -38,7 +39,7 @@ The game belongs to us. Some parts, such as the Unity engine, fonts and some sou
 
 ## Services of others
 
-The game is downloaded from GitHub and can show your activity on Discord. Those companies have their own terms, and we are not responsible for their services. Discord and GitHub did not make this game and don't sponsor it.
+The game is downloaded from GitHub, can show your activity on Discord, and uses Cloudflare to connect players for online battles. Online battles may be interrupted or stop being offered at any time. Those companies have their own terms, and we are not responsible for their services. Discord, GitHub and Cloudflare did not make this game and don't sponsor it.
 
 ## No guarantee
 
