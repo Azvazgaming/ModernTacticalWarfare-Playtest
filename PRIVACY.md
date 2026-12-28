@@ -2,16 +2,34 @@
 
 Last updated: 27 December 2026
 
-Modern Tactical Warfare has no accounts, no ads and no tracking of players. The game and its launcher don't send personal information to us. This policy explains what stays on your computer and which other companies are involved. "We" means Azvaz, the maker of the game.
+Modern Tactical Warfare has no accounts, no ads and no tracking of players. If you play online, a small service we run receives your IP address and player name to connect you with the other player. Otherwise the game and its launcher don't send personal information to us. This policy explains what stays on your computer and which other companies are involved. "We" means Azvaz, the maker of the game.
 
 ## What stays on your computer
 
 - **Your progress**, in `%USERPROFILE%\AppData\LocalLow\DefaultCompany\ModernTacticalWarfare`, with a backup copy.
 - **Log files** in the same folder. They describe your hardware and any errors, and help to find problems.
-- **Your settings**, such as sound, graphics and mouse speed, in the Windows registry under `HKEY_CURRENT_USER\Software\DefaultCompany\ModernTacticalWarfare`. Unity, the engine the game is made with, also keeps random ID numbers there.
+- **Your settings**, such as sound, graphics, mouse speed and your player name for online battles, in the Windows registry under `HKEY_CURRENT_USER\Software\DefaultCompany\ModernTacticalWarfare`. Unity, the engine the game is made with, also keeps random ID numbers there.
 - **The game and its launcher**, in the folder you chose, and the launcher's fonts in `%LOCALAPPDATA%\ModernTacticalWarfareLauncher`.
 
 We can't see any of this. The launcher reads your progress file only to pick the color of the faction you played last.
+
+## Online multiplayer
+
+This part applies to versions of the game with online battles, and only when you choose Host game or Join game.
+
+**The invite service.** Invite codes come from a small service that we run at Cloudflare. It brings two players together, and the battle itself doesn't pass through it. It receives your IP address, as every online service does, and the invite code. It also passes these on to the other player:
+
+- the player name you typed, or "Commander" if you didn't choose one;
+- the version of the game, and random numbers for this session;
+- the network addresses of your computer, both on the internet and in your own network, so the two computers can find each other.
+
+The service stores only the invite code, the time it was made and a random key for each player's seat. It doesn't store names, network addresses or anything about the battle. The stored data is deleted when both players leave, or otherwise within about 26 hours. Cloudflare's backups may hold it for up to 30 days more. Cloudflare may also keep technical logs of connections, which can include your IP address and the invite code. We may be able to see those logs for up to 7 days.
+
+**Finding your address.** The game asks a Cloudflare server (stun.cloudflare.com) which address your computer has on the internet. That server sees your IP address.
+
+**The other player.** The two computers connect directly, so each one gets the other's IP address. An IP address can show roughly where someone lives and who their internet provider is. Anyone who joins with your code can get yours, so share codes only with people you trust. The computers also send each other what the battle needs: faction, combat level, equipment, squads, and what you do in the battle. This traffic is protected against changes, but it is not encrypted. The game doesn't send your Windows user name, your files or your folders.
+
+What Cloudflare does with information is covered by [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
 
 ## Discord
 
@@ -40,7 +58,7 @@ The game is made with Unity. Unity's analytics, crash reports and ads are turned
 
 ## Your choices
 
-You can ask what we have about you, and ask us to correct or delete it, with the contacts below. This can only be what you sent us yourself, such as a note.
+You can ask what we have about you, and ask us to correct or delete it, with the contacts below. This can only be what you sent us yourself, such as a note, or the short-lived data of the invite service described above.
 
 To delete what is on your computer, remove the folder of the game, its shortcuts, and the folders and registry entry named above.
 
@@ -50,7 +68,7 @@ We don't knowingly collect personal information from children. If a child has se
 
 ## Changes
 
-If the game starts to handle information in another way, for example with online multiplayer, we will update this page before that version comes out. The date at the top shows the last change.
+If the game starts to handle information in another way, we will update this page before that version comes out. The date at the top shows the last change.
 
 ## Contact
 
