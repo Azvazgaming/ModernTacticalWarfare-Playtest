@@ -1,16 +1,17 @@
-# Privacy policy of Modern Tactical Warfare
+# Privacy policy of On My Lead
 
-Last updated: 29 December 2026
+Last updated: 30 December 2026
 
-Modern Tactical Warfare has no accounts, no ads and no tracking of players. If you play online, a small service we run receives your IP address and player name to connect you with the other player. Otherwise the game and its launcher don't send personal information to us. This policy explains what stays on your computer and which other companies are involved. "We" means Azvaz, the maker of the game.
+On My Lead has no accounts, no ads and no tracking of players. If you play online, a small service we run receives your IP address and player name to connect you with the other player. Otherwise the game and its launcher don't send personal information to us. This policy explains what stays on your computer and which other companies are involved. "We" means Azvaz, the maker of the game.
 
 ## What stays on your computer
 
-- **Your progress**, in `%USERPROFILE%\AppData\LocalLow\DefaultCompany\ModernTacticalWarfare`, with a backup copy.
+- **Your progress**, in `%USERPROFILE%\AppData\LocalLow\Azvaz\On My Lead`, with a backup copy.
 - **Maps you make or download**, in the `Maps` folder next to your progress. A map you make contains your player name. If you share the map, others can see that name and pass it on.
 - **Log files** in the same folder. They describe your hardware and any errors, and help to find problems.
-- **Your settings**, such as sound, graphics, mouse speed and your player name for online battles, in the Windows registry under `HKEY_CURRENT_USER\Software\DefaultCompany\ModernTacticalWarfare`. Unity, the engine the game is made with, also keeps random ID numbers there.
-- **The game and its launcher**, in the folder you chose, and the launcher's fonts in `%LOCALAPPDATA%\ModernTacticalWarfareLauncher`.
+- **Your settings**, such as sound, graphics, mouse speed and your player name for online battles, in the Windows registry under `HKEY_CURRENT_USER\Software\Azvaz\On My Lead`. Unity, the engine the game is made with, also keeps random ID numbers there.
+- **The game and its launcher**, in the folder you chose, and the launcher's fonts in `%LOCALAPPDATA%\OnMyLeadLauncher`.
+- **If you played before the game was called On My Lead**, copies of your progress, maps and settings also stay in the old places, `%USERPROFILE%\AppData\LocalLow\DefaultCompany\ModernTacticalWarfare` and `HKEY_CURRENT_USER\Software\DefaultCompany\ModernTacticalWarfare`. The game no longer uses them, and you can delete them.
 
 We can't see any of this. The launcher reads your progress file only to pick the color of the faction you played last.
 
@@ -73,5 +74,5 @@ If the game starts to handle information in another way, we will update this pag
 
 ## Contact
 
-- Email: moderntacticalwarfare@gmail.com
-- GitHub: [write an issue](https://github.com/Azvazgaming/ModernTacticalWarfare-Playtest/issues). Everybody can read what you write there, so use email for anything personal.
+- Email: onmyleadofficial@gmail.com
+- GitHub: [write an issue](https://github.com/Azvazgaming/OnMyLead-Playtest/issues). Everybody can read what you write there, so use email for anything personal.
