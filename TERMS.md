@@ -1,8 +1,8 @@
-# Terms of service of Modern Tactical Warfare
+# Terms of service of On My Lead
 
-Last updated: 27 December 2026
+Last updated: 30 December 2026
 
-These terms are between you and Azvaz, the maker of Modern Tactical Warfare ("we"). They cover the game and its launcher. By installing or playing the game you agree to them. If you don't agree, don't install it, or remove it.
+These terms are between you and Azvaz, the maker of On My Lead ("we"). They cover the game and its launcher. By installing or playing the game you agree to them. If you don't agree, don't install it, or remove it.
 
 ## Playing the game
 
@@ -55,5 +55,5 @@ We may change these terms. The newest version is always on this page, with its d
 
 ## Contact
 
-- Email: moderntacticalwarfare@gmail.com
-- GitHub: [write an issue](https://github.com/Azvazgaming/ModernTacticalWarfare-Playtest/issues). Everybody can read what you write there, so use email for anything personal.
+- Email: onmyleadofficial@gmail.com
+- GitHub: [write an issue](https://github.com/Azvazgaming/OnMyLead-Playtest/issues). Everybody can read what you write there, so use email for anything personal.
