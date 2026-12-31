@@ -1,6 +1,6 @@
 # Privacy policy of On My Lead
 
-Last updated: 30 December 2026
+Last updated: 31 December 2026
 
 On My Lead has no accounts, no ads and no tracking of players. If you play online, a small service we run receives your IP address and player name to connect you with the other player. Otherwise the game and its launcher don't send personal information to us. This policy explains what stays on your computer and which other companies are involved. "We" means Azvaz, the maker of the game.
 
@@ -8,7 +8,9 @@ On My Lead has no accounts, no ads and no tracking of players. If you play onlin
 
 - **Your progress**, in `%USERPROFILE%\AppData\LocalLow\Azvaz\On My Lead`, with a backup copy.
 - **Maps you make or download**, in the `Maps` folder next to your progress. A map you make contains your player name. If you share the map, others can see that name and pass it on.
-- **Log files** in the same folder. They describe your hardware and any errors, and help to find problems.
+- **Replays** of your last 20 battles against the computer, in the `Replays` folder next to your progress. An update of the game removes them. The replay of an online battle is not saved: it is gone when the next battle starts or the game closes.
+- **Videos you make from replays**, in `Videos\On My Lead`. They stay until you delete them.
+- **Log files** in the same folder as your progress. They describe your hardware and any errors, and help to find problems.
 - **Your settings**, such as sound, graphics, mouse speed and your player name for online battles, in the Windows registry under `HKEY_CURRENT_USER\Software\Azvaz\On My Lead`. Unity, the engine the game is made with, also keeps random ID numbers there.
 - **The game and its launcher**, in the folder you chose, and the launcher's fonts in `%LOCALAPPDATA%\OnMyLeadLauncher`.
 - **If you played before the game was called On My Lead**, copies of your progress, maps and settings also stay in the old places, `%USERPROFILE%\AppData\LocalLow\DefaultCompany\ModernTacticalWarfare` and `HKEY_CURRENT_USER\Software\DefaultCompany\ModernTacticalWarfare`. The game no longer uses them, and you can delete them.
@@ -29,7 +31,7 @@ The service stores only the invite code, the time it was made and a random key f
 
 **Finding your address.** The game asks a Cloudflare server (stun.cloudflare.com) which address your computer has on the internet. That server sees your IP address.
 
-**The other player.** The two computers connect directly, so each one gets the other's IP address. An IP address can show roughly where someone lives and who their internet provider is. Anyone who joins with your code can get yours, so share codes only with people you trust. The computers also send each other what the battle needs: faction, combat level, equipment, squads, and what you do in the battle. This traffic is protected against changes, but it is not encrypted. If the host picks a map made by a player and the friend says yes to the download, the host's computer sends that map directly to the friend. It includes the map's name, a small picture and its maker's player name. We don't receive or store it. The game doesn't send your Windows user name, your folders or any other files.
+**The other player.** The two computers connect directly, so each one gets the other's IP address. An IP address can show roughly where someone lives and who their internet provider is. Anyone who joins with your code can get yours, so share codes only with people you trust. The computers also send each other what the battle needs: faction, combat level, equipment, squads, and what you do in the battle. This traffic is protected against changes, but it is not encrypted. If the host picks a map made by a player and the friend says yes to the download, the host's computer sends that map directly to the friend. It includes the map's name, a small picture and its maker's player name. We don't receive or store it. When an online battle is over, the host's computer sends a recording of it directly to the friend, so both can watch the replay. It shows what both sides did in the battle, and it can contain a player name and the map that was played. We don't receive or store it. Videos made from a replay stay on the computer of the player who made them, unless that player shares them. The game doesn't send your Windows user name, your folders or any other files.
 
 What Cloudflare does with information is covered by [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
 
